@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useState } from "react";
+import { experience } from "./experience";
 import { projects } from "./projects";
 
 type Lang = "en" | "pt";
@@ -10,6 +11,7 @@ const copy = {
   en: {
     bio: "Software engineer in Brazil, tech lead at Opus Hub building AI agents and e-commerce integrations, and founder of Kleos. On the side, I ship my own products: AI agents, iOS and macOS apps.",
     projects: "Projects",
+    experience: "Experience",
     showAll: "Show all",
     showLess: "Show less",
     resume: "Résumé",
@@ -19,6 +21,7 @@ const copy = {
   pt: {
     bio: "Engenheiro de software no Brasil, líder técnico na Opus Hub construindo agentes de IA e integrações para e-commerce, e fundador do Kleos. Por fora, lanço produtos próprios: agentes de IA, apps iOS e macOS.",
     projects: "Projetos",
+    experience: "Experiência",
     showAll: "Ver todos",
     showLess: "Ver menos",
     resume: "Currículo",
@@ -125,6 +128,23 @@ export function Home() {
             </li>
           ))}
         </ul>
+      </section>
+
+      <section className="mt-14" aria-labelledby="experience">
+        <h2 id="experience" className="mb-3 text-sm text-neutral-600">{t.experience}</h2>
+        <ol className="flex flex-col">
+          {experience.map((item) => (
+            <li key={item.org} className="grid gap-1 border-t border-black/5 py-4 sm:grid-cols-[9.5rem_1fr] sm:gap-6">
+              <p className="font-mono text-xs leading-6 tabular-nums text-neutral-500">{item.period[lang]}</p>
+              <div>
+                <p className="text-[15px] font-medium">
+                  {item.org} <span className="font-normal text-neutral-500">· {item.role[lang]}</span>
+                </p>
+                <p className="mt-1 text-sm leading-6 text-neutral-500">{item.summary[lang]}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
       </section>
 
       <footer className="mt-14 flex items-center justify-between text-sm text-neutral-600">

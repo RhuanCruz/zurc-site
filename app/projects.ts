@@ -20,7 +20,7 @@ export const projects: Project[] = [
   {
     id: "licitaai",
     name: "LicitaAI",
-    url: "https://licitaai-two.vercel.app",
+    url: "https://licitaai.zurc.app",
     tint: "#d9dde6",
     description: {
       en: "A legal agent for public procurement, built with LangGraph and RAG.",
@@ -30,7 +30,7 @@ export const projects: Project[] = [
   {
     id: "falou",
     name: "Falou",
-    url: "https://falou.opusbr.com",
+    url: "https://falou.zurc.app",
     tint: "#cfe8d2",
     description: {
       en: "A voice assistant and dictation app for Mac.",
@@ -40,7 +40,7 @@ export const projects: Project[] = [
   {
     id: "luzzi",
     name: "Luzzi",
-    url: "https://luzzi.opusbr.com",
+    url: "https://luzzi.zurc.app",
     tint: "#f1e6d2",
     description: {
       en: "A daily planner with an AI-kept second brain.",
